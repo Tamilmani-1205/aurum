@@ -1,0 +1,48 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gold gradient definitions -->
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DAA520;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="goldBarGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFF8DC;stop-opacity:1" />
+      <stop offset="25%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="75%" style="stop-color:#DAA520;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="shineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle with gold gradient -->
+  <circle cx="16" cy="16" r="15" fill="url(#goldGradient)"/>
+  
+  <!-- Gold bar/coin shape -->
+  <rect x="8" y="10" width="16" height="12" rx="2" fill="url(#goldBarGradient)" stroke="#B8860B" stroke-width="0.5"/>
+  
+  <!-- Shine effect on gold bar -->
+  <rect x="8" y="10" width="16" height="4" rx="2" fill="url(#shineGradient)"/>
+  
+  <!-- Letter A in the center of the gold bar -->
+  <path d="M 12 18 L 16 12 L 20 18 M 13 16 L 19 16" 
+        stroke="#B8860B" 
+        stroke-width="1.5" 
+        fill="none" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  
+  <!-- Decorative dots on the gold bar -->
+  <circle cx="11" cy="13" r="0.8" fill="#DAA520"/>
+  <circle cx="21" cy="13" r="0.8" fill="#DAA520"/>
+  <circle cx="11" cy="19" r="0.8" fill="#DAA520"/>
+  <circle cx="21" cy="19" r="0.8" fill="#DAA520"/>
+  
+  <!-- Outer glow effect -->
+  <circle cx="16" cy="16" r="14" fill="none" stroke="#FFD700" stroke-width="0.5" opacity="0.6"/>
+</svg> 

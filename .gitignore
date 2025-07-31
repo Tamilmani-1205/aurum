@@ -84,7 +84,7 @@ jspm_packages/
 
 # Gatsby files
 .cache/
-public
+# public (commented out to allow React public folder)
 
 # Storybook build outputs
 .out
@@ -344,6 +344,7 @@ temp/
 *.bmp
 *.tiff
 *.svg
+!aurum-frontend/public/*.svg
 *.ico
 *.webp
 *.heic
