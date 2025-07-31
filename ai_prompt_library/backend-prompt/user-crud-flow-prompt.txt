@@ -1,0 +1,68 @@
+Create a RESTful user controller and a corresponding service layer that provides GET, POST, PUT, and DELETE endpoints for managing users.
+
+Use the following PostgreSQL schema:
+
+sql
+CREATE TABLE Users (
+    id SERIAL PRIMARY KEY,
+    first_name VARCHAR(100) NOT NULL,
+    last_name VARCHAR(100) NOT NULL,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    phone VARCHAR(20),
+    created_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW(),
+    updated_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW(),
+    created_by INTEGER DEFAULT 1,
+    updated_by INTEGER DEFAULT 1,
+    is_deleted BOOLEAN DEFAULT FALSE,
+    is_active BOOLEAN DEFAULT TRUE
+);
+
+CREATE TABLE Roles (
+    id SERIAL PRIMARY KEY,
+    role_name VARCHAR(100) NOT NULL UNIQUE,
+    description TEXT,
+    created_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW(),
+    updated_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW(),
+    created_by INTEGER DEFAULT 1,
+    updated_by INTEGER DEFAULT 1,
+    is_deleted BOOLEAN DEFAULT FALSE,
+    is_active BOOLEAN DEFAULT TRUE
+);
+
+CREATE TABLE User_Role (
+    id SERIAL PRIMARY KEY,
+    user_id INTEGER NOT NULL,
+    role_id INTEGER NOT NULL,
+    created_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW(),
+    updated_at TIMESTAMP WITHOUT TIME ZONE DEFAULT NOW(),
+    created_by INTEGER DEFAULT 1,
+    updated_by INTEGER DEFAULT 1,
+    is_deleted BOOLEAN DEFAULT FALSE,
+    is_active BOOLEAN DEFAULT TRUE,
+    CONSTRAINT fk_user_role_user FOREIGN KEY (user_id) REFERENCES Users(id),
+    CONSTRAINT fk_user_role_role FOREIGN KEY (role_id) REFERENCES Roles(id)
+);
+Requirements:
+
+Implement a basic service layer for the user entity with functions for create, read (all/by id), update, and soft delete (set is_deleted = true). The service layer should encapsulate all business logic and DB interaction (parameterized queries or ORM), and be used by the controller.
+
+Implement GET /users (list all users), GET /users/:id (get user by id).
+
+Implement POST /users (create user).
+
+Implement PUT /users/:id (update user).
+
+Implement DELETE /users/:id (soft delete user by setting is_deleted = true).
+
+Ensure email uniqueness and validation.
+
+On POST and PUT, update created_at/updated_at accordingly.
+
+Optionally: Include role mapping on user creation (accept array of roles and update the User_Role table).
+
+Use meaningful error handling and return appropriate status codes.
+
+Exclude users with is_deleted = TRUE from GET responses.
+
+Optionally, provide example request/response for each endpoint.

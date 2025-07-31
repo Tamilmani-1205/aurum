@@ -1,0 +1,53 @@
+Create a modern React frontend base project setup with the following features and structure:
+
+Use React 18+ with functional components and hooks (e.g., useState, useEffect).
+
+Use Create React App.
+
+Include React Router v6+ for client-side routing.
+
+Setup global state management using Redux Toolkit.
+
+Use Axios for HTTP requests to interact with a backend API.
+
+Include Animate.css for easy integration of CSS animations and smooth UI transitions.
+
+Setup a clean folder structure, for example:
+
+text
+/src/components      — Reusable UI components
+/src/pages           — Page-level components corresponding to routes
+/src/services        — API service calls and HTTP logic
+/src/context or /src/store  — For global state management
+/src/hooks           — Custom reusable hooks
+/src/utils           — Utility functions/helpers
+/src/assets          — Images, icons, stylesheets (including Animate.css import)
+/src/App.js          — Main app component with router setup
+/src/index.js        — Entry point
+Include:
+
+Basic theming or styling setup with CSS Modules.
+
+Setup environment variables for API base URL and other configurations.
+
+Create a sample API service module (api.js), using Axios, with proper error handling and loading state management.
+
+Implement basic form handling using React Hook Form or React’s controlled components.
+
+Integrate Animate.css to add animation classes to components for smooth entrances, attention effects, or transitions.
+
+(Optional) Setup a basic authentication flow scaffold (login/logout) if relevant.
+
+Include a README.md with instructions on how to install dependencies, run the development server, and build the production app.
+
+Deliverables:
+
+Folder and file structure overview.
+
+Sample App.js showcasing React Router setup and use of Animate.css for animated route transitions or component effects.
+
+Sample services/api.js demonstrating API calls with error and loading state handling.
+
+Example React component that fetches data from the API and displays it with Animate.css animation classes applied.
+
+Clear installation and run instructions.

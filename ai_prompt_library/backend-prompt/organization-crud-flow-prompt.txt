@@ -1,0 +1,32 @@
+Create an organization controller that includes endpoints to create, update (edit), and delete organizations.
+
+Special deletion logic:
+When deleting an organization, ensure that the following actions are performed as part of a transactional or atomic operation:
+
+Set is_deleted to TRUE and is_active to FALSE for:
+
+The organization being deleted (Organization table)
+
+All users linked to that organization (User_Organization table)
+
+All products associated with that organization (Products_Organization table)
+
+Refer to the schema below:
+
+sql
+-- Full schema omitted for brevity refer @file V2__table_creation
+-- Includes: Products, Users, Roles, Organization, User_Products, User_Role, User_Organization, Products_Organization
+Requirements:
+
+Implement endpoints for:
+
+POST /organizations — Create organization
+
+PUT /organizations/:id — Edit organization
+
+DELETE /organizations/:id — Soft delete organization (per the special logic above)
+
+Ensure all deactivations (is_deleted=TRUE, is_active=FALSE) are handled for related users and products (see the above associations).
+
+Apply changes in an atomic fashion to prevent partial updates.
+

@@ -1,0 +1,29 @@
+Develop a Product controller that supports CRUD operations including creating new products, retrieving products filtered by organization ID, updating product details, and deleting products.
+
+Use the following PostgreSQL schema (with organization_id now included in the Products table instead of a separate mapping table):
+@file V2__table_creation and @file V4__update_product_organization.sql
+
+-- Additional related tables (Users, Roles, etc.) as context.
+
+Requirements:
+
+Implement endpoints to:
+
+Create a new product.
+
+Retrieve products filtered by organization_id.
+
+Update product information.
+
+Delete a product (soft delete by setting is_deleted = true and is_active = false).
+
+Ensure data integrity and proper handling of foreign key constraints.
+
+Exclude soft-deleted products from retrieval endpoints.
+
+Update timestamps and audit fields (created_at, updated_at, created_by, updated_by) appropriately.
+
+Use parameterized queries or an ORM to prevent SQL injection.
+
+Include meaningful error handling and HTTP status codes.
+
