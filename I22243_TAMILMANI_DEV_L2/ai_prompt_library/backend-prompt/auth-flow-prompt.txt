@@ -1,0 +1,33 @@
+Implement authentication using JWT (JSON Web Tokens) and role-based authorization as follows:
+
+When a user successfully logs in, generate a JWT that encodes the user’s id and roles.
+
+Store the JWT on the client (e.g., in HTTP-only cookies or local storage).
+
+For all protected API requests:
+
+Require the JWT token to be sent (typically in the Authorization: Bearer <token> header).
+
+Implement server-side middleware to:
+
+Decrypt (verify) the incoming JWT using your app’s secret key.
+
+Validate the token's integrity, expiry, and that the associated user exists and is active.
+
+Extract the user's roles and attach them to the request context.
+
+For restricted endpoints, check user roles against the required role(s) (e.g., allow only SUPER_USER or ADMIN roles for certain operations).
+
+If the token is expired, invalid, or the user does not have the necessary role, return a 401 Unauthorized or 403 Forbidden response.
+
+Additional details to include:
+
+Hash and securely store user passwords.
+
+Issue a new JWT on every login, with a standard expiry (e.g., 1 hour or as per your policy).
+
+Example login endpoint: validates user credentials, creates and returns the JWT.
+
+Example middleware: checks for the JWT, verifies, extracts claims (roles), and enforces authorization based on roles for any given API route.
+
+Use standard JWT libraries for your language/framework and do not store sensitive user info in the payload

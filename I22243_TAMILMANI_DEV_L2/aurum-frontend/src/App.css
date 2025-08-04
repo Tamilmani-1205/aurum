@@ -1,0 +1,46 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Animation duration adjustments */
+.animate__animated {
+  animation-duration: 0.8s;
+}
+
+.animate__fadeIn {
+  animation-duration: 0.6s;
+}
+
+.animate__slideInUp {
+  animation-duration: 0.7s;
+}
+
+.animate__slideInDown {
+  animation-duration: 0.7s;
+}
+
+.animate__slideInLeft {
+  animation-duration: 0.8s;
+}
+
+.animate__slideInRight {
+  animation-duration: 0.8s;
+}
+
+.animate__zoomIn {
+  animation-duration: 0.6s;
+}
+
+.animate__bounceIn {
+  animation-duration: 0.8s;
+}
+
+.animate__flipInX {
+  animation-duration: 0.8s;
+}
+
+.animate__flipInY {
+  animation-duration: 0.8s;
+} 

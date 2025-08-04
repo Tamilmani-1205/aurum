@@ -1,0 +1,2 @@
+-- Flyway migration script: initial setup
+-- Add your SQL migration statements here 

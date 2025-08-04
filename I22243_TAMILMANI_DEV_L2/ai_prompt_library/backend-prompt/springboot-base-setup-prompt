@@ -1,0 +1,21 @@
+Create a folder structure for a backend application using the following technologies: Maven, Spring Boot, Java, Spring Boot MVC, Flyway, and application.yaml for configuration
+and following structure :
+
+aurum-backend/
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── aurum/
+│       │           └── backend/
+│       │               ├── controller/
+│       │               ├── service/
+│       │               ├── repository/
+│       │               ├── model/
+│       │               └── AurumBackend.java
+│       └── resources/
+│           ├── application.yaml
+│           └── db/
+│               └── migration/
+│                   └── V1__init.sql
+├── pom.xml
